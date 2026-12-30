@@ -155,6 +155,14 @@ Curated highlights (own repos + notable forks/contributions). Shields auto‑ref
 
 <table>
         <tr>
+            <td width="300px"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fvj952vjf3ippy9svgz79.jpg" alt="thumbnail"></td>
+            <td>
+                <a href="https://dev.to/victor1890/my-ai-english-teacher-forgot-who-she-was-after-one-minute-1g8f">My AI English Teacher Forgot Who She Was After One...</a>
+                <div>Hi there!  English isn&#39;t my first language. I use it at work, but speaking is the hard part, and I...</div>
+                <div><i>30/12/2026</i></div>
+            </td>
+        </tr>
+        <tr>
             <td width="300px"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2F1yxdqpwvjsgs0h1gfgtl.png" alt="thumbnail"></td>
             <td>
                 <a href="https://dev.to/victor1890/production-is-not-a-joke-a-lesson-i-learned-the-hard-way-5blo">Production Is Not a Joke: A Lesson I Learned the...</a>
@@ -184,14 +192,6 @@ Curated highlights (own repos + notable forks/contributions). Shields auto‑ref
                 <a href="https://dev.to/victor1890/battle-of-the-nodejs-orms-sequelize-vs-prisma-3j8b">Battle of the Node.js ORMs: Sequelize vs. Prisma</a>
                 <div>In the ever-evolving landscape of Node.js development, choosing the right Object-Relational Mapper...</div>
                 <div><i>27/02/2024</i></div>
-            </td>
-        </tr>
-        <tr>
-            <td width="300px"><img src="https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.amazonaws.com%2Fuploads%2Farticles%2Futf9mws6l69xkab0xpmp.jpg" alt="thumbnail"></td>
-            <td>
-                <a href="https://dev.to/victor1890/the-best-orms-for-nodejs-app-development-in-2023-1blk">The Best ORMs for Node.js App Development in 2023</a>
-                <div>What is an ORM?   Object-relational mapping (ORMs) are a type of software that provides a...</div>
-                <div><i>01/11/2023</i></div>
             </td>
         </tr>
 </table>
